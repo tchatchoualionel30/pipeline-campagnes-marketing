@@ -1,0 +1,4 @@
+streamlit==1.68.0
+pandas==3.1.0
+duckdb==2.0.1
+tzdata==2026.5
